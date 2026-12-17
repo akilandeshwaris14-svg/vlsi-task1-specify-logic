@@ -1,0 +1,5 @@
+Practice data: 16 rows, mismatches vs model: 0
+T01 Normal input: expected=1 observed=1 -> PASS
+T02 Missing or empty input: expected=REJECTED(input_b='') observed=REJECTED(input_b='') -> PASS
+T03 Constraint violation: expected=REJECTED(input_a='2') observed=REJECTED(input_a='2') -> PASS
+T04 Reset overrides all inputs: expected=0 observed=0 -> PASS

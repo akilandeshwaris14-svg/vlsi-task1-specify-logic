@@ -1,0 +1,5 @@
+test_id,test_case,expected,observed,pass_fail,evidence
+T01,"Normal input - Row T08 (reset=0,enable=1,a=1,b=1) -> 1",1,1,PASS,Row T08 in practice-data.csv; model_output column in truth_table.csv
+T02,"Missing or empty input - input_b empty -> flagged, not silently filled",REJECTED(input_b=''),REJECTED(input_b=''),PASS,"Synthetic row reset=0,enable=1,a=1,b=<empty>; see test_log.txt"
+T03,Constraint violation - input_a=2 (not 0/1) -> rejected,REJECTED(input_a='2'),REJECTED(input_a='2'),PASS,"Synthetic row reset=0,enable=1,a=2,b=1; see test_log.txt"
+T04,"Reset overrides all inputs - Row T16 (reset=1,enable=1,a=1,b=1) -> 0",0,0,PASS,Row T16 in practice-data.csv
